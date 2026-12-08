@@ -21,7 +21,7 @@ See https://hiringsai.com/agent, https://hiringsai.com/automate, and https://hir
 
 ## Free tools
 
-90+ free tools at [hiringsai.com/tools](https://hiringsai.com/tools).
+139 free tools at [hiringsai.com/tools](https://hiringsai.com/tools), plus 60 playbooks, 100 connector guides, 30 templates and 52 long-form articles.
 
 ## Elsewhere
 
